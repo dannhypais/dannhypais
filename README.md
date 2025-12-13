@@ -4,10 +4,10 @@ Sou o Daniel Pais, comecei neste mundo no 10º com o curso profissional de Técn
 Fora do ecrã gosto de jogar futebol e viajar.  
 
 A licenciatura está a dar-me uma base sólida e versátil:  
-- **Linguagens Principais**: Java (e JavaFX), HTML/CSS, JavaScript, Node.js, Python, C, C#, R, Assembly.  
+- **Linguagens Principais**: Java (e JavaFX), HTML/CSS, JavaScript, Node.js, Python, C, C#, R, Assembly e Lisp.  
 - **Desenvolvimento**: Unity, Flutter, Entity Framework.  
 - **Bases de Dados**: MySQL, SQL Server.  
-- **Outros**: Redes de computadores, Arquitetura de computadores e Gestão de Projetos Informáticos.  
+- **Outros**: Redes de computadores, Arquitetura de computadores, Gestão de Projetos Informáticos e Segurança Informática.  
 
 **Favoritos?** Java e MySQL.   
 
